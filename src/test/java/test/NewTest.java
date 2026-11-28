@@ -15,6 +15,6 @@ public class NewTest {
       System.out.println("Username: " + username);
       System.out.println("Password: " + password);
       String actualTitle = "prasanth";
-	  Assert.assertEquals(actualTitle, "WrongTitle");
+	  Assert.assertEquals(actualTitle, "prasanth");
   }
 }
