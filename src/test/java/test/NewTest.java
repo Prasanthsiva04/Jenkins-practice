@@ -7,6 +7,8 @@ public class NewTest {
   @Test
   public void readJenkinsParameters() {
 
+	// Practicing GitHub Pull Request workflow
+
 	  String url = System.getProperty("appUrl", "https://qa-demo.com");
 	  String username = System.getProperty("username", "qauser");
 	  String password = System.getProperty("password", "test123");
