@@ -13,6 +13,5 @@ public class NewTest {
       System.out.println("Application URL: " + url);
       System.out.println("Username: " + username);
       System.out.println("Password: " + password);
-      System.out.println("success");
   }
 }
