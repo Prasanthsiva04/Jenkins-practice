@@ -7,14 +7,14 @@ public class NewTest {
   @Test
   public void readJenkinsParameters() {
 
-      String url = System.getProperty("appUrl");
-      String username = System.getProperty("username");
-      String password = System.getProperty("password");
+	  String url = System.getProperty("appUrl", "https://qa-demo.com");
+	  String username = System.getProperty("username", "qauser");
+	  String password = System.getProperty("password", "test123");
 
       System.out.println("Application URL: " + url);
       System.out.println("Username: " + username);
       System.out.println("Password: " + password);
       String actualTitle = "prasanth";
-	  Assert.assertEquals(actualTitle, "prasanth");
-  }
+	  Assert.assertEquals(actualTitle, "prasanthsiva");
+ }
 }
