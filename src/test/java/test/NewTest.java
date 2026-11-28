@@ -1,5 +1,6 @@
 package test;
 
+import org.testng.Assert;
 import org.testng.annotations.Test;
 
 public class NewTest {
@@ -13,5 +14,7 @@ public class NewTest {
       System.out.println("Application URL: " + url);
       System.out.println("Username: " + username);
       System.out.println("Password: " + password);
+      String actualTitle = "prasanth";
+	  Assert.assertEquals(actualTitle, "WrongTitle");
   }
 }
