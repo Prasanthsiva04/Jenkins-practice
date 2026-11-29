@@ -8,6 +8,7 @@ public class NewTest {
   public void readJenkinsParameters() {
 
 	// Practicing GitHub Pull Request workflow
+	// Practicing GitHub Pull Request workflow-pull request
 
 	  String url = System.getProperty("appUrl", "https://qa-demo.com");
 	  String username = System.getProperty("username", "qauser");
@@ -16,7 +17,7 @@ public class NewTest {
       System.out.println("Application URL: " + url);
       System.out.println("Username: " + username);
       System.out.println("Password: " + password);
-      String actualTitle = "prasanth";
+      String actualTitle = "prasanthsiva";
 	  Assert.assertEquals(actualTitle, "prasanthsiva");
  }
 }
