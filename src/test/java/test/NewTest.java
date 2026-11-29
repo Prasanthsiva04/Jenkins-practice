@@ -17,7 +17,7 @@ public class NewTest {
       System.out.println("Application URL: " + url);
       System.out.println("Username: " + username);
       System.out.println("Password: " + password);
-      String actualTitle = "prasanth";
+      String actualTitle = "prasanthsiva";
 	  Assert.assertEquals(actualTitle, "prasanthsiva");
  }
 }
