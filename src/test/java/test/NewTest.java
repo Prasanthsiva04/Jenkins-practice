@@ -19,5 +19,6 @@ public class NewTest {
       System.out.println("Password: " + password);
       String actualTitle = "prasanthsiva";
 	  Assert.assertEquals(actualTitle, "prasanthsiva");
+	  System.out.println();
  }
 }
